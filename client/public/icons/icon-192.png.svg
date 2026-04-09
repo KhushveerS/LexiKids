@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="40" fill="#0d0d0f"/>
+  <rect x="8" y="8" width="176" height="176" rx="34" fill="none" stroke="rgba(201,184,0,0.4)" stroke-width="2"/>
+  <text y="140" x="20" font-size="140">⚖️</text>
+</svg>
